@@ -1,55 +1,59 @@
-# KantinKita
+﻿# KantinKita
 
-## 1. Tujuan Proyek
+## Deskripsi Proyek
+KantinKita merupakan aplikasi untuk membantu pengelolaan kantin, mulai dari pencatatan transaksi, pemesanan makanan, pengelolaan stok, hingga pemantauan laporan penjualan.
 
-KantinKita merupakan proyek sistem informasi kantin yang dirancang untuk membantu kasir mencatat transaksi, mahasiswa melakukan pemesanan makanan, pemilik stan mengelola stok menu, serta pengelola memantau laporan penjualan secara lebih mudah dan terorganisir.
+## Tujuan
+- Mempermudah kasir mencatat transaksi.
+- Membantu mahasiswa melakukan preorder.
+- Memudahkan pemilik stan mengelola stok.
+- Membantu pengelola memantau penjualan.
 
-## 2. Masalah Pengguna
+## Masalah Pengguna
+Proses pencatatan transaksi dan pemesanan makanan secara manual dapat menyebabkan kesalahan serta menyulitkan pemantauan stok dan laporan penjualan.
 
-Proses pengelolaan kantin yang dilakukan secara manual dapat menimbulkan beberapa kendala, seperti:
-- Pencatatan transaksi yang kurang terorganisir.
-- Kesulitan mengetahui ketersediaan stok makanan.
-- Mahasiswa harus menunggu untuk melakukan pemesanan.
-- Mahasiswa kesulitan mengetahui status pesanan.
-- Pengelola membutuhkan waktu untuk merekap penjualan harian.
+## Ruang Lingkup
+- Login kasir.
+- Pengelolaan daftar menu.
+- Pencatatan transaksi.
+- Preorder mahasiswa.
+- Pemantauan status pesanan.
+- Pengelolaan stok.
+- Laporan penjualan.
 
-KantinKita dirancang untuk membantu mengatasi permasalahan tersebut melalui sistem pengelolaan kantin berbasis digital.
+## Daftar Berkas Repository
 
-## 3. Ruang Lingkup Proyek
+- README.md: Dokumentasi utama proyek.
+- docs/visi-produk.md: Visi produk KantinKita.
+- docs/ruang-lingkup.md: Ruang lingkup proyek.
+- docs/pengguna.md: Profil pengguna.
+- docs/kebutuhan-fungsional.md: Kebutuhan fungsional.
+- docs/kebutuhan-nonfungsional.md: Kebutuhan nonfungsional.
+- docs/user-stories.md: Daftar user stories.
+- docs/acceptance-criteria.md: Kriteria penerimaan fitur.
 
-Fitur yang direncanakan dalam KantinKita:
+## Cara Menjalankan atau Menggunakan Repository
 
-1. Login kasir ke dalam sistem.
-2. Melihat, mencari, dan mengelola daftar menu.
-3. Mencatat transaksi dan menghitung total pembayaran.
-4. Mencatat metode pembayaran dan menghasilkan bukti transaksi.
-5. Mahasiswa membuat preorder dan menentukan waktu pengambilan.
-6. Mahasiswa melihat status pesanan.
-7. Kasir memperbarui status pesanan.
-8. Pemilik stan mengelola menu dan stok.
-9. Sistem mencegah pemesanan menu yang habis.
-10. Pengelola melihat laporan penjualan harian dan berdasarkan tanggal.
-11. Pengguna melihat riwayat transaksi atau pesanan.
-12. Sistem memberikan pesan yang jelas ketika koneksi terputus.
+1. Pastikan Git sudah terpasang pada komputer.
+2. Buka terminal atau PowerShell.
+3. Clone repository menggunakan perintah:
 
-## 4. Daftar Berkas Repository
+   git clone https://github.com/septianaprizal01-dotcom/-uts-kantinkita-24312088.git
 
-- `README.md` : Dokumentasi utama dan penjelasan proyek KantinKita.
-- `docs/visi-produk.md` : Visi produk dan pengguna sasaran.
-- `docs/ruang-lingkup.md` : Ruang lingkup proyek.
-- `docs/pengguna.md` : Profil pengguna.
-- `docs/kebutuhan-fungsional.md` : Kebutuhan fungsional.
-- `docs/kebutuhan-nonfungsional.md` : Kebutuhan nonfungsional.
-- `docs/user-stories.md` : Daftar user story.
-- `docs/acceptance-criteria.md` : Kriteria penerimaan fitur.
+4. Masuk ke folder repository:
 
-## 5. Status Proyek
+   cd -uts-kantinkita-24312088
 
-Proyek KantinKita saat ini berada pada tahap perencanaan kebutuhan dan dokumentasi menggunakan GitHub Issues, Labels, serta Git untuk manajemen repositori.
+5. Buka folder repository menggunakan Visual Studio Code atau editor lainnya.
+6. Baca dokumentasi pada folder docs untuk memahami proyek KantinKita.
 
-## 6. Identitas Repository
+## Pengguna Sasaran
 
-- Nama Proyek: KantinKita
-- Mata Kuliah: Proyek Perangkat Lunak (INF 224102)
-- Jenis Tugas: UTS Praktik GitHub
-- NPM: 24312088
+- Kasir.
+- Mahasiswa.
+- Pemilik stan.
+- Pengelola kantin.
+
+## Status Proyek
+
+Tahap dokumentasi dan perencanaan kebutuhan sistem.
