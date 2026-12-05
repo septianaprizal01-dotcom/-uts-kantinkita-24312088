@@ -25,6 +25,12 @@
 2. **Layanan Pengantaran Makanan**
    Sistem hanya berfokus pada pemesanan dan pengambilan makanan di kantin.
 
-## 3. Batasan Proyek
+## 3. Alasan Fitur Dikecualikan
+
+Fitur pembayaran digital otomatis dikecualikan karena pengembangannya membutuhkan integrasi dengan pihak penyedia layanan pembayaran serta pengaturan keamanan transaksi yang lebih kompleks.
+
+Layanan pengantaran makanan juga belum menjadi prioritas karena tujuan utama KantinKita adalah membantu operasional kantin dan mempermudah mahasiswa melakukan pemesanan serta pengambilan makanan secara langsung.
+
+## 4. Batasan Proyek
 
 Pengembangan KantinKita difokuskan pada kebutuhan utama operasional kantin, yaitu transaksi, preorder, pengelolaan stok, dan laporan penjualan.
